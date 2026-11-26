@@ -1,0 +1,24 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Credentials
+authorization.txt
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# Generated attendance reports (may contain personal data)
+attendance_sheet.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
